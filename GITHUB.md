@@ -20,7 +20,7 @@ gh auth login
 Proje klasöründe:
 
 ```powershell
-cd "C:\Users\sezer\OneDrive\Masaüstü\bs\İttihat ve terakki"
+cd "C:\Users\sezer\OneDrive\Masaüstü\bs\Bushido Wildcats"
 gh repo create bushido-wildcats-jahrein-temasi --public --source=. --remote=origin --description "Bushido Wildcats — Jahrein Chrome MV3 yeni sekme teması ve dashboard" --push
 ```
 

@@ -69,3 +69,12 @@ Düz HTML, CSS, vanilla JavaScript. Build aracı yok.
 |-------|----------|
 | `node scripts/sync-theme.js` | Tema paketini senkronize et |
 | `node scripts/package-release.js` | Doğrula + `dist/` ZIP oluştur |
+
+## GitHub
+
+```powershell
+gh auth login
+gh repo create bushido-wildcats-jahrein-temasi --public --source=. --remote=origin --push
+```
+
+Ayrıntılar: **`GITHUB.md`**

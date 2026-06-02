@@ -1,0 +1,225 @@
+{
+  "manifest_version": 3,
+  "name": "Bushido Wildcats — Jahrein Teması (Renkler)",
+  "version": "1.4.0",
+  "description": "Bushido Wildcats ve Jahrein temalı özel tarayıcı görünümü",
+  "icons": {
+    "16": "images/icon-16.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame.png",
+      "theme_frame_incognito": "images/frame.png",
+      "theme_frame_incognito_inactive": "images/frame.png",
+      "theme_ntp_background": "images/background.png",
+      "theme_ntp_attribution": "images/logo.png"
+    },
+    "colors": {
+      "frame": [
+        5,
+        4,
+        3
+      ],
+      "frame_inactive": [
+        4,
+        3,
+        3
+      ],
+      "frame_incognito": [
+        27,
+        8,
+        7
+      ],
+      "frame_incognito_inactive": [
+        23,
+        7,
+        6
+      ],
+      "background_tab": [
+        42,
+        31,
+        18
+      ],
+      "background_tab_inactive": [
+        10,
+        8,
+        5
+      ],
+      "background_tab_incognito": [
+        27,
+        10,
+        8
+      ],
+      "background_tab_incognito_inactive": [
+        9,
+        7,
+        5
+      ],
+      "toolbar": [
+        18,
+        14,
+        10
+      ],
+      "toolbar_text": [
+        255,
+        216,
+        140
+      ],
+      "toolbar_button_icon": [
+        200,
+        168,
+        75
+      ],
+      "toolbar_field": [
+        12,
+        9,
+        6
+      ],
+      "toolbar_field_border": [
+        84,
+        71,
+        32
+      ],
+      "toolbar_field_focus": [
+        31,
+        23,
+        14
+      ],
+      "toolbar_field_text": [
+        255,
+        216,
+        140
+      ],
+      "toolbar_field_highlight": [
+        200,
+        168,
+        75
+      ],
+      "toolbar_field_highlight_text": [
+        255,
+        216,
+        140
+      ],
+      "toolbar_top_separator": [
+        6,
+        4,
+        3
+      ],
+      "toolbar_bottom_separator": [
+        200,
+        168,
+        75
+      ],
+      "tab_text": [
+        255,
+        216,
+        140
+      ],
+      "tab_background_text": [
+        122,
+        92,
+        40
+      ],
+      "tab_background_text_inactive": [
+        83,
+        63,
+        27
+      ],
+      "tab_background_text_incognito": [
+        122,
+        92,
+        40
+      ],
+      "tab_background_text_incognito_inactive": [
+        83,
+        63,
+        27
+      ],
+      "bookmark_text": [
+        200,
+        168,
+        75
+      ],
+      "ntp_background": [
+        5,
+        4,
+        3
+      ],
+      "ntp_text": [
+        255,
+        216,
+        140
+      ],
+      "ntp_link": [
+        200,
+        168,
+        75
+      ],
+      "ntp_header": [
+        18,
+        14,
+        10
+      ],
+      "omnibox_background": [
+        12,
+        9,
+        6
+      ],
+      "omnibox_text": [
+        255,
+        216,
+        140
+      ],
+      "omnibox_selection": [
+        84,
+        71,
+        32
+      ],
+      "omnibox_results_background": [
+        18,
+        14,
+        10
+      ],
+      "omnibox_results_text": [
+        255,
+        216,
+        140
+      ],
+      "button_background": [
+        16,
+        12,
+        9
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.1,
+        0.72,
+        0.62
+      ],
+      "frame": [
+        -1,
+        -1,
+        -1
+      ],
+      "frame_inactive": [
+        -1,
+        -1,
+        -1
+      ],
+      "background_tab": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    }
+  }
+}

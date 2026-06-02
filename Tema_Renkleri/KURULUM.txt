@@ -1,0 +1,37 @@
+Bushido Wildcats — Tarayıcı Teması (v1.4.0)
+============================================
+
+Sekme çubuğu, adres çubuğu, yer imleri ve tarayıcı çerçevesi renkleri.
+MV3 Chrome Theme.
+
+KURULUM
+-------
+
+1. chrome://extensions → Geliştirici modu açık.
+2. "Paketlenmemiş öğe yükle" → bu Tema_Renkleri klasörünü seçin
+   (içinde manifest.json ve images/ olmalı).
+3. Listede "Bushido Wildcats — Jahrein Teması (Renkler)" görünür.
+
+Dashboard ile birlikte
+----------------------
+
+Dashboard eklentisi (proje kökü) ayrı yüklenir. İki eklenti birlikte çalışır.
+
+Renk görünmüyorsa
+------------------
+
+chrome://settings/appearance → Chrome'un kendi profil rengi temasını
+sıfırlayın (eklenti temasını ezer).
+
+Güncelleme
+----------
+
+Geliştirici modunda: önce proje kökünde
+  node scripts/sync-theme.js
+çalıştırın, sonra bu eklentiyi chrome://extensions üzerinden yenileyin.
+
+Önbellek
+--------
+
+Cached Theme.pak dosyası oluşursa silin ve eklentiyi yenileyin.
+sync-theme.js bu dosyayı otomatik temizler.

@@ -1,0 +1,29 @@
+Bushido Wildcats — Dashboard Eklentisi (v1.1.0)
+==============================================
+
+Yeni sekme dashboard'u. Sekme çubuğu renkleri için Tema_Renkleri paketini
+ayrıca yüklemeniz gerekir.
+
+KURULUM
+-------
+
+1. Chrome veya Brave'de chrome://extensions adresini açın.
+2. Sağ üstten "Geliştirici modu"nu açın.
+3. "Paketlenmemiş öğe yükle" → manifest.json dosyasının bulunduğu KÖK klasörü seçin.
+4. Yeni sekme açıldığında dashboard görünür.
+
+TEMA RENKLERİ (AYRI PAKET)
+--------------------------
+
+Sekme çubuğu ve çerçeve renkleri için:
+  Tema_Renkleri/KURULUM.txt dosyasına bakın.
+
+Yenileme
+--------
+
+chrome://extensions → bu eklentinin "Yenile" düğmesi.
+
+Gizlilik
+--------
+
+privacy.html — eklenti içinden veya yeni sekme alt linkinden erişilir.

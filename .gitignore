@@ -1,0 +1,7 @@
+Tema_Renkleri/Cached Theme.pak
+**/Cached Theme.pak
+dist/
+Chrome*/
+.DS_Store
+Thumbs.db
+*.log

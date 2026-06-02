@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkında — Bushido Wildcats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" />
+  <style>
+    :root {
+      --accent: #c8a84b;
+      --accent2: #8b1a1a;
+      --glass-bg: rgba(18, 12, 6, 0.85);
+      --glass-border: rgba(200, 168, 75, 0.20);
+      --text: #ffd88c;
+      --text-dim: rgba(200, 160, 80, 0.65);
+      --text-bright: #ffe8b0;
+      --radius: 14px;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      min-height: 100vh;
+      color: var(--text);
+      background: #060402 url('images/background.png') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(8, 5, 2, 0.90) 0%, rgba(12, 8, 4, 0.96) 100%);
+      z-index: 1;
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      width: 100%;
+      background: var(--glass-bg);
+      border: 1.5px solid transparent;
+      border-image: linear-gradient(135deg, var(--accent) 0%, rgba(200, 168, 75, 0.15) 50%, var(--accent2) 100%) 1;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+      padding: 40px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+      border-bottom: 1.5px solid var(--glass-border);
+      padding-bottom: 20px;
+    }
+    .logo-img {
+      height: 75px;
+      margin-bottom: 15px;
+      filter: drop-shadow(0 4px 12px rgba(200, 168, 75, 0.4));
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 26px;
+      color: var(--accent);
+      text-shadow: 0 0 12px rgba(200, 168, 75, 0.35);
+      margin-bottom: 8px;
+    }
+    .version {
+      font-size: 12px;
+      color: var(--text-dim);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .content {
+      line-height: 1.8;
+      font-size: 14.5px;
+      color: var(--text-bright);
+    }
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 18px;
+      color: var(--accent);
+      margin: 25px 0 12px;
+      border-bottom: 1px dashed var(--glass-border);
+      padding-bottom: 6px;
+    }
+    p {
+      margin-bottom: 16px;
+      font-family: 'Lora', serif;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .feature-item {
+      background: rgba(200, 168, 75, 0.03);
+      border: 1px solid var(--glass-border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13.5px;
+    }
+    .feature-icon {
+      font-size: 20px;
+      color: var(--accent);
+    }
+    .highlight {
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .quote-box {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      background: rgba(200, 168, 75, 0.05);
+      border-left: 3px solid var(--accent);
+      padding: 15px 20px;
+      margin: 20px 0;
+      color: var(--text-dim);
+    }
+    footer {
+      text-align: center;
+      margin-top: 35px;
+      padding-top: 20px;
+      border-top: 1.5px solid var(--glass-border);
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+    .nav-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      border: 1px solid var(--glass-border);
+      padding: 8px 18px;
+      transition: all 0.3s;
+    }
+    .nav-link:hover {
+      background: rgba(200, 168, 75, 0.08);
+      border-color: var(--accent);
+      box-shadow: 0 0 10px rgba(200, 168, 75, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <img id="about-logo" src="" alt="Logo" class="logo-img">
+      <h1>HAKKINDA</h1>
+      <p class="version">Bushido Wildcats Jahrein Teması — Sürüm 1.1.0</p>
+    </header>
+
+    <div class="content">
+      <p><span class="highlight">Bushido Wildcats - Jahrein Teması</span>, ünlü yayıncı ve espor figürü <span class="highlight">Jahrein (Ahmet Sonuç)</span> ve onun kurucusu/parçası olduğu espor takımı <span class="highlight">Bushido Wildcats</span>'in asil, mücadeleci ve espor ruhundan ilham alan premium bir yeni sekme eklentisidir.</p>
+
+      <div class="quote-box">
+        "Benim görüşümün senin için hiçbir önemi yok." <br>
+        — Jahrein
+      </div>
+
+      <p>Bu çalışma; oyun dünyasının dinamizmi ile esporun kararlı duruşunu tek bir gövdede birleştirmeyi hedeflemektedir. Günlük tarayıcı kullanımınızı sıradanlıktan çıkararak, her yeni sekmede espor ve yayın dünyasının atmosferini, derin bir saydamlık ve modern teknolojiyi (Manifest V3) bir arada yaşatır.</p>
+
+      <h2>Premium Özellikler</h2>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <span class="feature-icon">📡</span>
+          <span><strong>İçerik Takibi:</strong> YouTube, Kick ve X üzerinden Jahrein'in son paylaşımlarına tek tıkla git.</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">📜</span>
+          <span><strong>Lord'un Fermanı:</strong> Jahrein'in yayınlarından seçilmiş günün sözü.</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">☀</span>
+          <span><strong>Anlık Hava Durumu:</strong> Bulunduğunuz şehre göre özelleşen, anlık güncellenen hava durumu bilgisi.</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">✦</span>
+          <span><strong>Günün Jahrein Sözü:</strong> Jahrein'in yayınlarındaki en popüler ve esprili replikleri.</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🕰</span>
+          <span><strong>Klasik & Analog Saat:</strong> Tarihi kadrana sahip analog saat veya modern dijital gösterim seçeneği.</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🖼</span>
+          <span><strong>Saydam Parşömen Cam:</strong> İnce grain dokusu ve espor altını kenarlıklarla çevrili floating kartlar.</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">⚡</span>
+          <span><strong>Pratik Kısayollar:</strong> Sürükle-bırak destekli, özelleştirilebilir hızlı bağlantılar ve espor ikon seti.</span>
+        </div>
+      </div>
+
+      <h2>Tarihsel Arka Plan</h2>
+      <p>Eklentinin ana temasını oluşturan arka plan görselinde; Jahrein, Bushido Wildcats taht odasında görkemli bir duruş sergilemektedir. Takımın vahşi doğasını simgeleyen Wildcat/Jaguar sancakları ve tahtın etrafındaki detaylar, tarayıcınızın her yeni sekmesinde oyun dünyasının o iddialı ve asil havasını hissettirecektir.</p>
+    </div>
+
+    <footer>
+      <p>© 2026 Bushido Wildcats Teması. Tüm hakları saklıdır. Manifest V3 uyumlu.</p>
+      <div class="footer-links">
+        <a href="newtab.html" class="nav-link">YENİ SEKME</a>
+        <a href="privacy.html" class="nav-link">GİZLİLİK POLİTİKASI</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets.js"></script>
+  <script>applyBrandLogos(['about-logo']);</script>
+</body>
+</html>

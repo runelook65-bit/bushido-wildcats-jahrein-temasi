@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bushido Wildcats — Ayarlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;500&display=swap" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="popup-header">
+    <img id="popup-logo" src="" alt="Logo" class="popup-logo" />
+    <div class="popup-header-text">
+      <h1>Bushido Wildcats</h1>
+      <p>v1.1.0 — Jahrein Teması</p>
+    </div>
+  </div>
+
+  <!-- Tab Navigasyon -->
+  <nav class="tab-nav">
+    <button class="tab-btn active" data-tab="gorunum">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/></svg>
+      Görünüm
+    </button>
+    <button class="tab-btn" data-tab="araclar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      Araçlar
+    </button>
+    <button class="tab-btn" data-tab="kisayollar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      Kısayollar
+    </button>
+    <button class="tab-btn" data-tab="hakkinda">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      Hakkında
+    </button>
+  </nav>
+
+  <!-- ===================== GÖRÜNÜM SEKMESİ ===================== -->
+  <div class="tab-content active" id="tab-gorunum">
+
+    <div class="theme-install-alert" id="theme-install-alert">
+      <strong>Tarayıcı renkleri ayrı eklenti (MV3)</strong>
+      <p>Ekranda gördüğün <em>v1.1.0</em> sadece dashboard. Sekme çubuğu renkleri için <code>Tema_Renkleri</code> klasörünü <strong>ayrıca</strong> yükle.</p>
+      <ol>
+        <li><code>chrome://extensions</code> aç</li>
+        <li><strong>Paketlenmemiş öğe yükle</strong> (yeni yükleme)</li>
+        <li><code>…/Tema_Renkleri</code> klasörünü seç — üst klasör değil</li>
+        <li>Listede <strong>iki eklenti</strong> olmalı: v1.1.0 + <strong>v1.4.0 (Renkler)</strong></li>
+      </ol>
+      <p class="hint"><strong>Chrome'da renk yoksa:</strong> <code>chrome://settings/appearance</code> → profil/Chrome renk temasını sıfırla (eklenti temasını ezer).</p>
+      <button type="button" class="theme-install-btn" id="open-extensions-btn">Uzantılar sayfasını aç</button>
+    </div>
+
+    <div class="section">
+      <h2>🖼 Arka Plan Teması</h2>
+      <div class="bg-theme-grid" id="bgThemeGrid">
+        <button type="button" class="bg-theme-btn active" data-bg-index="0" title="Altın & Kırmızı">
+          <span class="bg-theme-swatch" style="background: linear-gradient(135deg, #050403, #8b1a1a);"></span>
+          <span class="bg-theme-label">Taht Odası</span>
+        </button>
+        <button type="button" class="bg-theme-btn" data-bg-index="1" title="Bronz">
+          <span class="bg-theme-swatch" style="background: linear-gradient(135deg, #141008, #645028);"></span>
+          <span class="bg-theme-label">Bronz Zırh</span>
+        </button>
+        <button type="button" class="bg-theme-btn" data-bg-index="2" title="Gece Mavi">
+          <span class="bg-theme-swatch" style="background: linear-gradient(135deg, #040a14, #285078);"></span>
+          <span class="bg-theme-label">Gece Savaşı</span>
+        </button>
+        <button type="button" class="bg-theme-btn" data-bg-index="3" title="Kan Kırmızısı">
+          <span class="bg-theme-swatch" style="background: linear-gradient(135deg, #180808, #c8a84b);"></span>
+          <span class="bg-theme-label">Wildcat</span>
+        </button>
+      </div>
+      <input type="hidden" id="bgIndex" value="0" />
+    </div>
+
+    <div class="section">
+      <h2>🖼 Arka Plan Opaklığı</h2>
+      <div class="range-row">
+        <input type="range" id="bgOpacity" min="10" max="100" value="100" />
+        <span id="bgOpacityVal">100%</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>💧 Arka Plan Bulanıklığı</h2>
+      <div class="range-row">
+        <input type="range" id="bgBlur" min="0" max="20" value="0" />
+        <span id="bgBlurVal">0px</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🕰 Saat Stili</h2>
+      <div class="radio-group">
+        <label class="radio-item">
+          <input type="radio" name="clockMode" id="clockMode-digital" value="digital" checked />
+          <span>Dijital</span>
+        </label>
+        <label class="radio-item">
+          <input type="radio" name="clockMode" id="clockMode-analog" value="analog" />
+          <span>Analog</span>
+        </label>
+        <label class="radio-item">
+          <input type="radio" name="clockMode" id="clockMode-both" value="both" />
+          <span>İkisi Birden</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🎨 Aksan Renkleri</h2>
+      <div class="color-grid">
+        <div class="color-row">
+          <label>Ana Aksan</label>
+          <input type="color" id="accentColor" value="#c8a84b" />
+        </div>
+        <div class="color-row">
+          <label>İkincil Aksan</label>
+          <input type="color" id="accentColor2" value="#8b1a1a" />
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🖥 Chrome / Brave Tema Renkleri</h2>
+      <p class="hint section-intro">Sekme çubuğu, adres çubuğu ve çerçeve. Değişiklikler <code>Tema_Renkleri/</code> paketine uygulanır.</p>
+      <div class="color-grid">
+        <div class="color-row">
+          <label>Çerçeve (Frame)</label>
+          <input type="color" id="colorFrame" value="#0a0705" />
+        </div>
+        <div class="color-row">
+          <label>Araç Çubuğu</label>
+          <input type="color" id="colorToolbar" value="#1a140e" />
+        </div>
+        <div class="color-row">
+          <label>Sekme Yazısı</label>
+          <input type="color" id="colorTabText" value="#ffd88c" />
+        </div>
+        <div class="color-row">
+          <label>Pasif Sekme Yazısı</label>
+          <input type="color" id="colorTabBgText" value="#7a5c28" />
+        </div>
+        <div class="color-row">
+          <label>Yer İmi / Aksan</label>
+          <input type="color" id="colorBookmark" value="#c8a84b" />
+        </div>
+        <div class="color-row">
+          <label>NTP Arka Plan</label>
+          <input type="color" id="colorNtpBg" value="#050403" />
+        </div>
+      </div>
+      <p class="hint">Manifest indirdikten sonra <code>Tema_Renkleri/manifest.json</code> üzerine yazın ve tema eklentisini yenileyin. Veya: <code>node scripts/sync-theme.js</code></p>
+      <button class="theme-manifest-btn" id="theme-manifest-btn">📥 Tema Manifesti İndir</button>
+    </div>
+
+    <div class="tab-actions">
+      <button class="save-btn" id="save-btn-gorunum">💾 Kaydet</button>
+    </div>
+
+  </div>
+
+  <!-- ===================== ARAÇLAR SEKMESİ ===================== -->
+  <div class="tab-content" id="tab-araclar">
+
+    <div class="section">
+      <h2>🔍 Arama Motoru</h2>
+      <select id="searchEngine">
+        <option value="google">Google</option>
+        <option value="bing">Bing</option>
+        <option value="duckduckgo">DuckDuckGo</option>
+        <option value="yandex">Yandex</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <h2>📍 Hava Durumu Şehri</h2>
+      <select id="prayerCity">
+        <option value="Istanbul">İstanbul</option>
+        <option value="Ankara">Ankara</option>
+        <option value="Izmir">İzmir</option>
+        <option value="Bursa">Bursa</option>
+        <option value="Antalya">Antalya</option>
+        <option value="Adana">Adana</option>
+        <option value="Konya">Konya</option>
+        <option value="Gaziantep">Gaziantep</option>
+        <option value="Samsun">Samsun</option>
+        <option value="Trabzon">Trabzon</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <h2>📦 Tema İçe / Dışa Aktarma</h2>
+      <div class="import-export-row">
+        <button class="ie-btn export-btn" id="export-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Dışa Aktar
+        </button>
+        <label class="ie-btn import-btn" for="import-file">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          İçe Aktar
+        </label>
+        <input type="file" id="import-file" accept=".json" style="display:none" />
+      </div>
+      <p class="hint">Tüm ayarlarınızı JSON olarak kaydedin ve geri yükleyin.</p>
+    </div>
+
+    <div class="tab-actions">
+      <button class="save-btn" id="save-btn-araclar">💾 Kaydet</button>
+    </div>
+
+  </div>
+
+  <!-- ===================== KISAYOLLAR SEKMESİ ===================== -->
+  <div class="tab-content" id="tab-kisayollar">
+
+    <div class="section">
+      <h2>⚡ Hızlı Kısayollar</h2>
+      <div id="popup-shortcuts-list" class="popup-shortcuts-list"></div>
+
+      <div class="add-sc-row">
+        <input type="text" id="popup-sc-name" placeholder="Ad" />
+        <input type="url" id="popup-sc-url" placeholder="https://..." />
+        <button class="add-sc-btn" id="popup-sc-add">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Ekle
+        </button>
+      </div>
+      <p class="hint">Kısayolları buradan ekleyip silebilirsiniz. Yeni sekme sayfasıyla senkronize çalışır.</p>
+    </div>
+
+  </div>
+
+  <!-- ===================== HAKKINDA SEKMESİ ===================== -->
+  <div class="tab-content" id="tab-hakkinda">
+
+    <div class="about-box">
+      <img id="about-tab-logo" src="" alt="Logo" class="about-logo" />
+      <h2 class="about-title">Bushido Wildcats Teması</h2>
+      <p class="about-version">Sürüm 1.1.0</p>
+      <p class="about-desc">
+        Jahrein ve Bushido Wildcats espor takımından ilham alınarak tasarlanmış premium bir Chrome / Brave tarayıcı uzantısıdır.
+        Lord'un Fermanı, İçerik Takibi, sosyal linkler, hava durumu, analog saat ve özelleştirilebilir arka planlar sunar.
+      </p>
+      <div class="about-features">
+        <div class="feature-item"><span>📡</span><span>İçerik Takibi (YouTube, X, Kick)</span></div>
+        <div class="feature-item"><span>📜</span><span>Lord'un Fermanı — Günün Sözü</span></div>
+        <div class="feature-item"><span>☀</span><span>Canlı Hava Durumu</span></div>
+        <div class="feature-item"><span>🕰</span><span>Dijital & Analog Saat</span></div>
+        <div class="feature-item"><span>🖼</span><span>4 Tema Arka Planı</span></div>
+        <div class="feature-item"><span>⚡</span><span>Sürükle-Bırak Kısayollar</span></div>
+      </div>
+      <div class="about-links" style="display:flex;justify-content:center;gap:12px;margin:15px 0 10px;">
+        <a href="about.html" target="_blank" style="color:var(--accent);text-decoration:none;font-size:11px;font-family:'Cinzel',serif;border:1px solid var(--glass-border);padding:6px 14px;transition:background 0.2s;">Hakkında Sayfası</a>
+        <a href="privacy.html" target="_blank" style="color:var(--accent);text-decoration:none;font-size:11px;font-family:'Cinzel',serif;border:1px solid var(--glass-border);padding:6px 14px;transition:background 0.2s;">Gizlilik Politikası</a>
+      </div>
+      <p class="about-footer">Manifest V3 · Chrome & Brave Uyumlu</p>
+    </div>
+
+  </div>
+
+  <!-- Toast -->
+  <div id="saved-toast" class="toast hidden">✓ Kaydedildi!</div>
+
+  <script src="assets.js"></script>
+  <script src="theme-palette.js"></script>
+  <script src="popup.js"></script>
+  <script>
+    applyBrandLogos(['popup-logo', 'about-tab-logo']);
+  </script>
+</body>
+</html>

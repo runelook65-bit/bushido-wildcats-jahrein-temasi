@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gizlilik Politikası — Bushido Wildcats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" />
+  <style>
+    :root {
+      --accent: #c8a84b;
+      --accent2: #8b1a1a;
+      --glass-bg: rgba(18, 12, 6, 0.85);
+      --glass-border: rgba(200, 168, 75, 0.20);
+      --text: #ffd88c;
+      --text-dim: rgba(200, 160, 80, 0.65);
+      --text-bright: #ffe8b0;
+      --radius: 14px;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      min-height: 100vh;
+      color: var(--text);
+      background: #060402 url('images/background.png') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(8, 5, 2, 0.90) 0%, rgba(12, 8, 4, 0.96) 100%);
+      z-index: 1;
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      width: 100%;
+      background: var(--glass-bg);
+      border: 1.5px solid transparent;
+      border-image: linear-gradient(135deg, var(--accent) 0%, rgba(200, 168, 75, 0.15) 50%, var(--accent2) 100%) 1;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+      padding: 40px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    header {
+      text-align: center;
+      margin-bottom: 35px;
+      border-bottom: 1.5px solid var(--glass-border);
+      padding-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 26px;
+      color: var(--accent);
+      text-shadow: 0 0 12px rgba(200, 168, 75, 0.35);
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 12px;
+      color: var(--text-dim);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .content {
+      line-height: 1.8;
+      font-size: 14.5px;
+      color: var(--text-bright);
+    }
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 18px;
+      color: var(--accent);
+      margin: 25px 0 12px;
+      border-bottom: 1px dashed var(--glass-border);
+      padding-bottom: 6px;
+    }
+    p {
+      margin-bottom: 16px;
+      font-family: 'Lora', serif;
+    }
+    ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+      list-style-type: square;
+      color: var(--text-dim);
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .highlight {
+      color: var(--accent);
+      font-weight: 500;
+    }
+    footer {
+      text-align: center;
+      margin-top: 35px;
+      padding-top: 20px;
+      border-top: 1.5px solid var(--glass-border);
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: var(--accent);
+      text-decoration: none;
+      font-family: 'Cinzel', serif;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      border: 1px solid var(--glass-border);
+      padding: 8px 18px;
+      transition: all 0.3s;
+    }
+    .back-link:hover {
+      background: rgba(200, 168, 75, 0.08);
+      border-color: var(--accent);
+      box-shadow: 0 0 10px rgba(200, 168, 75, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>GİZLİLİK POLİTİKASI</h1>
+      <p class="subtitle">Bushido Wildcats Jahrein Teması & Yeni Sekme Eklentisi</p>
+    </header>
+
+    <div class="content">
+      <p>Son Güncelleme: 2 Haziran 2026</p>
+
+      <p><span class="highlight">Bushido Wildcats Teması</span> olarak gizliliğinize son derece önem veriyoruz. Bu gizlilik politikası belgesi, eklentimizi kullanırken hangi verilerinizin işlendiğini, saklandığını ve korunduğunu açıkça belirtmek amacıyla hazırlanmıştır. Chrome Web Store Kullanıcı Verileri Politikası standartlarına tam uyumludur.</p>
+
+      <h2>1. Veri Toplama ve İşleme</h2>
+      <p>Eklentimiz, kullanıcılardan hiçbir şekilde kişisel olarak tanımlanabilir bilgi (PII) <span class="highlight">toplamaz, kaydetmez ve harici sunuculara göndermez.</span> Tüm kişisel tercihleriniz ve ayarlarınız tamamen yerel olarak saklanır.</p>
+      <ul>
+        <li><strong>Ayar Verileri:</strong> Aksan renkleriniz, saat stili tercihleriniz, hızlı erişim kısayollarınız gibi özelleştirmeler tamamen tarayıcınızın yerel depolama alanında (<code style="color:var(--accent)">chrome.storage.local</code> ve <code style="color:var(--accent)">chrome.storage.sync</code>) saklanır.</li>
+        <li><strong>Arama Sorguları:</strong> Arama çubuğu üzerinden yaptığınız aramalar doğrudan seçtiğiniz arama motoruna (Google, Bing vb.) yönlendirilir. Arama terimleriniz tarafımızca asla kaydedilmez veya izlenmez.</li>
+      </ul>
+
+      <h2>2. Üçüncü Taraf API Entegrasyonları</h2>
+      <p>Eklenti, widget'ları doldurmak için aşağıdaki harici servislere istek gönderir. Kişisel kimlik bilgisi iletilmez:</p>
+      <ul>
+        <li><strong>Hava Durumu (Open-Meteo):</strong> Seçilen şehrin koordinatları <code style="color:var(--accent)">api.open-meteo.com</code> adresine gönderilir.</li>
+        <li><strong>Kısayol simgeleri (Google):</strong> Site alan adı <code style="color:var(--accent)">www.google.com/s2/favicons</code> servisine iletilir.</li>
+        <li><strong>İçerik Takibi — YouTube:</strong> Kanal RSS feed'i <code style="color:var(--accent)">youtube.com/feeds/videos.xml</code> üzerinden okunur.</li>
+        <li><strong>İçerik Takibi — Kick:</strong> Son yayın bilgisi <code style="color:var(--accent)">kick.com/api/v2</code> üzerinden alınır.</li>
+        <li><strong>İçerik Takibi — X:</strong> Profil bilgisi <code style="color:var(--accent)">api.fxtwitter.com</code> üzerinden alınır; korumalı hesaplarda yalnızca profile yönlendirilir.</li>
+      </ul>
+      <p>İçerik Takibi verileri 15 dakika yerel önbellekte tutulur; sunucularımıza aktarılmaz.</p>
+
+      <h2>3. Veri Güvenliği ve İzinler</h2>
+      <p>Eklentimiz yalnızca işlevlerini yerine getirmek için gereken minimum izin seviyesini talep eder:</p>
+      <ul>
+        <li><strong>"storage":</strong> Ayarlarınızın ve kısayollarınızın tarayıcı profilinizde saklanabilmesi ve cihazlarınız arasında eşitlenebilmesi için gereklidir.</li>
+        <li><strong>"tabs":</strong> Ayarları popup panelinden kaydettiğinizde, açık olan Yeni Sekme sayfalarının otomatik olarak yenilenebilmesi amacıyla kullanılır.</li>
+        <li><strong>Host izinleri:</strong> Hava durumu, favicon, YouTube RSS, Kick API ve FxTwitter için yalnızca bu alan adlarına istek gönderilir.</li>
+      </ul>
+
+      <h2>4. Değişiklikler</h2>
+      <p>Bu gizlilik politikası, Chrome Web Store kurallarındaki güncellemeler veya yeni eklenti özellikleri doğrultusunda zaman zaman güncellenebilir. Kullanıcılarımızın bu sayfayı periyodik olarak incelemeleri önerilir.</p>
+
+      <h2>5. İletişim</h2>
+      <p>Gizlilik politikamız veya eklentinin işleyişi hakkında herhangi bir sorunuz olması durumunda bizimle geliştirici profilimiz üzerinden iletişime geçebilirsiniz.</p>
+    </div>
+
+    <footer>
+      <p>© 2026 Bushido Wildcats Teması. Tüm hakları saklıdır.</p>
+      <a href="newtab.html" class="back-link">YENİ SEKME'YE DÖN</a>
+    </footer>
+  </div>
+
+</body>
+</html>

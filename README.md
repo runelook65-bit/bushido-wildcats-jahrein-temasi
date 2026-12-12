@@ -1,5 +1,12 @@
 # Bushido Wildcats — Jahrein Teması
 
+<p>
+  <img src="https://img.shields.io/badge/Chrome%20%2F%20Brave-Manifest%20V3-dc2626" alt="Manifest V3">
+  <img src="https://img.shields.io/badge/Dashboard-v1.1.0-111827" alt="Dashboard v1.1.0">
+  <img src="https://img.shields.io/badge/Tema-v1.4.0-b91c1c" alt="Tema v1.4.0">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT-blue" alt="MIT License"></a>
+</p>
+
 Jahrein ve Bushido Wildcats espor takımından ilham alınmış **Chrome / Brave** tarayıcı teması ve özel yeni sekme dashboard'u.
 
 ## Sürüm
